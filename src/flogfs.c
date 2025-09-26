@@ -489,7 +489,7 @@ flog_result_t flog_prealloc_prime() {
     flog_inode_init_sector_spare_t inode_spare;
     flog_block_idx_t block;
     flog_result_t fr;
-    uint32_t tries = 64;
+    uint32_t tries = 2048;
 
     flog_lock_fs();
     flash_lock();
